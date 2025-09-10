@@ -21,10 +21,10 @@ global.setting = {
 };
 
 global.config = {
-  owner: ["6282263096788", "6283136099660"],
+  owner: ["6289688206739"],
   ownerlid: ["242588711973065@lid"],
   name: "Kashiwada-san",
-  ownername: "Dxyz",
+  ownername: "WILY",
   menu: {
     thumbnailUrl: "https://files.cloudkuimages.guru/images/v1UQW3VA.jpg",
   }, //thumbnail: fs.readFileSync('./image/tambahkan-ft-trus-kasih-nama')
@@ -33,20 +33,20 @@ global.config = {
     //thumbnail: fs.readFileSync('./image/tambahkan-ft-trus-kasih-nama')
   },
   wagc: [
-    "https://chat.whatsapp.com/JyeT1hdCPJeLy95tzx5eyI",
-    "https://chat.whatsapp.com/DfffgArbTUu46nqCgmCbE0",
+    "https://chat.whatsapp.com/KOHWg6v5GCc9pxpVIj0GtB",
+    "https://chat.whatsapp.com/KOHWg6v5GCc9pxpVIj0GtB",
   ],
   apikey: "https://izumiiiiiiii.dpdns.org",
   web: "https://izumiiiiiiii.dpdns.org/",
-  saluran: "120363401113812327@newsletter",
+  saluran: "120363312297133690@newsletter",
   jid: "120363267102694949@g.us",
-  wach: "https://whatsapp.com/channel/0029VadFS3r89inc7Jjus03W",
+  wach: "https://whatsapp.com/channel/0029VaiyhS37IUYSuDJoJj1L",
   link: {
     tt: "https://www.tiktok.com/@leooxzy_ganz/",
   },
   sticker: {
-    packname: "〆 Kashiwada-San",
-    author: "By: Dxyz 〆",
+    packname: "〆 Bang",
+    author: "By: Wily 〆",
   },
   tz: "Asia/Jakarta",
 };
