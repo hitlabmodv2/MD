@@ -1,0 +1,16 @@
+{
+  "phoneNumber": "120363403600616189@newsletter",
+  "jid": "120363403600616189@newsletter",
+  "lid": null,
+  "timestamp": "2025-09-09T13:34:31.516Z",
+  "history": {
+    "firstSeen": "2025-09-08T12:50:32.026Z",
+    "lastSeen": "2025-09-09T13:34:31.516Z",
+    "jid": "120363403600616189@newsletter",
+    "lid": null,
+    "usageCount": 17,
+    "isGroup": false,
+    "chatType": "private",
+    "messageType": "imageMessage"
+  }
+}

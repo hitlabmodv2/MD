@@ -1,0 +1,16 @@
+{
+  "phoneNumber": "6281393564657",
+  "jid": "6281393564657@s.whatsapp.net",
+  "lid": "174577888038922@lid",
+  "timestamp": "2025-09-09T14:10:18.259Z",
+  "history": {
+    "firstSeen": "2025-09-08T13:50:02.817Z",
+    "lastSeen": "2025-09-09T14:10:18.259Z",
+    "jid": "6281393564657@s.whatsapp.net",
+    "lid": "174577888038922@lid",
+    "usageCount": 5,
+    "isGroup": false,
+    "chatType": "private",
+    "messageType": "unknown"
+  }
+}

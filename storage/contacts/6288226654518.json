@@ -1,0 +1,17 @@
+{
+  "phoneNumber": "6288226654518",
+  "jid": "6288226654518@s.whatsapp.net",
+  "lid": "23326588194845@lid",
+  "timestamp": "2025-09-09T09:02:45.175Z",
+  "history": {
+    "firstSeen": "2025-09-08T12:53:24.917Z",
+    "lastSeen": "2025-09-09T09:02:45.175Z",
+    "jid": "6288226654518@s.whatsapp.net",
+    "lid": "23326588194845@lid",
+    "usageCount": 10,
+    "isGroup": true,
+    "chatType": "group",
+    "messageType": "extendedTextMessage",
+    "lastGroupChat": "120363383540766761@g.us"
+  }
+}

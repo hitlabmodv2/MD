@@ -1,0 +1,16 @@
+{
+  "phoneNumber": "6285779669266",
+  "jid": "6285779669266@s.whatsapp.net",
+  "lid": "165717085294691@lid",
+  "timestamp": "2025-09-09T03:56:53.800Z",
+  "history": {
+    "firstSeen": "2025-09-08T13:53:12.856Z",
+    "lastSeen": "2025-09-09T03:56:53.800Z",
+    "jid": "6285779669266@s.whatsapp.net",
+    "lid": "165717085294691@lid",
+    "usageCount": 2,
+    "isGroup": false,
+    "chatType": "private",
+    "messageType": "protocolMessage"
+  }
+}

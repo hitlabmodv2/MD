@@ -1,0 +1,17 @@
+{
+  "phoneNumber": "6287840123282",
+  "jid": "6287840123282@s.whatsapp.net",
+  "lid": "87535728472095@lid",
+  "timestamp": "2025-09-08T13:02:54.142Z",
+  "history": {
+    "firstSeen": "2025-09-08T13:02:54.142Z",
+    "lastSeen": "2025-09-08T13:02:54.142Z",
+    "jid": "6287840123282@s.whatsapp.net",
+    "lid": "87535728472095@lid",
+    "usageCount": 1,
+    "isGroup": true,
+    "chatType": "group",
+    "messageType": "ephemeralMessage",
+    "lastGroupChat": "120363363036005418@g.us"
+  }
+}

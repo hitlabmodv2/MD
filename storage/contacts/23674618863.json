@@ -1,0 +1,17 @@
+{
+  "phoneNumber": "23674618863",
+  "jid": "23674618863@s.whatsapp.net",
+  "lid": "29683190116597@lid",
+  "timestamp": "2025-09-10T08:02:30.308Z",
+  "history": {
+    "firstSeen": "2025-09-07T22:19:25.093Z",
+    "lastSeen": "2025-09-10T08:02:30.308Z",
+    "jid": "23674618863@s.whatsapp.net",
+    "lid": "29683190116597@lid",
+    "usageCount": 5,
+    "isGroup": true,
+    "chatType": "group",
+    "messageType": "extendedTextMessage",
+    "lastGroupChat": "120363383540766761@g.us"
+  }
+}

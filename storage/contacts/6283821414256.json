@@ -1,0 +1,16 @@
+{
+  "phoneNumber": "6283821414256",
+  "jid": "6283821414256@s.whatsapp.net",
+  "lid": "87540023476360@lid",
+  "timestamp": "2025-09-09T12:59:50.662Z",
+  "history": {
+    "firstSeen": "2025-09-09T09:18:53.115Z",
+    "lastSeen": "2025-09-09T12:59:50.662Z",
+    "jid": "6283821414256@s.whatsapp.net",
+    "lid": "87540023476360@lid",
+    "usageCount": 3,
+    "isGroup": false,
+    "chatType": "private",
+    "messageType": "unknown"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "phoneNumber": "156182794784889",
+  "jid": "156182794784889@lid",
+  "lid": "156182794784889@lid",
+  "timestamp": "2025-09-08T13:58:21.080Z",
+  "history": {
+    "firstSeen": "2025-09-08T13:58:21.080Z",
+    "lastSeen": "2025-09-08T13:58:21.080Z",
+    "jid": "156182794784889@lid",
+    "lid": "156182794784889@lid",
+    "usageCount": 1,
+    "isGroup": true,
+    "chatType": "group",
+    "messageType": "unknown",
+    "lastGroupChat": "120363383540766761@g.us"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "phoneNumber": "60172160495",
+  "jid": "60172160495@s.whatsapp.net",
+  "lid": "67066115670033@lid",
+  "timestamp": "2025-09-10T05:41:49.636Z",
+  "history": {
+    "firstSeen": "2025-09-09T10:22:16.395Z",
+    "lastSeen": "2025-09-10T05:41:49.636Z",
+    "jid": "60172160495@s.whatsapp.net",
+    "lid": "67066115670033@lid",
+    "usageCount": 2,
+    "isGroup": false,
+    "chatType": "private",
+    "messageType": "imageMessage"
+  }
+}

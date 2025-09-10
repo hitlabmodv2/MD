@@ -1,0 +1,17 @@
+{
+  "phoneNumber": "23326588194845",
+  "jid": "23326588194845@lid",
+  "lid": "23326588194845@lid",
+  "timestamp": "2025-09-09T08:20:52.781Z",
+  "history": {
+    "firstSeen": "2025-09-09T08:20:52.781Z",
+    "lastSeen": "2025-09-09T08:20:52.781Z",
+    "jid": "23326588194845@lid",
+    "lid": "23326588194845@lid",
+    "usageCount": 1,
+    "isGroup": true,
+    "chatType": "group",
+    "messageType": "unknown",
+    "lastGroupChat": "120363383540766761@g.us"
+  }
+}
